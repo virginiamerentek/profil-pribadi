@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil — Virginia Christia Velove Merentek</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            blush: {
+              50: '#fdf2f8',
+              100: '#fce7f3',
+              200: '#fbcfe8',
+              400: '#f472b6',
+              500: '#ec4899',
+              600: '#db2777',
+            },
+            skysoft: {
+              50: '#f0f7ff',
+              100: '#e0efff',
+              200: '#c7e0ff',
+              400: '#7ba7f7',
+              500: '#5b8def',
+              600: '#4273d6',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blush-50 via-white to-skysoft-50 text-slate-800 antialiased selection:bg-blush-200 selection:text-slate-900">
+  <!-- Dekorasi cahaya latar belakang bernuansa pink lembut dan biru langit -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div class="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-blush-200/45 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-24 h-80 w-80 rounded-full bg-skysoft-200/50 blur-3xl"></div>
+    <div class="absolute -bottom-24 left-1/3 h-72 w-72 rounded-full bg-blush-100/65 blur-3xl"></div>
+  </div>
+
+  <!-- Bilah navigasi atas -->
+  <header class="sticky top-0 z-20 border-b border-blush-100/80 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#atas" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-slate-900 sm:text-base">
+        <span class="h-2.5 w-2.5 rounded-full bg-gradient-to-r from-blush-500 to-skysoft-500"></span>
+        <span>Virginia C. V. Merentek</span>
+      </a>
+      <nav aria-label="Navigasi bagian" class="hidden items-center gap-3 text-xs font-medium text-slate-600 md:flex">
+        <a href="#biodata" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blush-50 hover:text-blush-600">Biodata</a>
+        <a href="#tentang" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blush-50 hover:text-blush-600">Tentang Saya</a>
+        <a href="#minat" class="rounded-lg px-2.5 py-1.5 transition hover:bg-skysoft-50 hover:text-skysoft-600">Minat &amp; Nilai</a>
+        <a href="#hobi" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blush-50 hover:text-blush-600">Hobi</a>
+        <a href="#perjalanan" class="rounded-lg px-2.5 py-1.5 transition hover:bg-skysoft-50 hover:text-skysoft-600">Perjalanan</a>
+        <a href="#sapaan" class="rounded-lg bg-gradient-to-r from-blush-500 to-skysoft-500 px-3 py-1.5 text-white shadow-sm transition hover:opacity-95">Sapaan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="atas" class="mx-auto max-w-4xl space-y-8 px-4 py-8 sm:px-6 sm:py-12">
+    <!-- Kartu Header & Foto Profil -->
+    <section class="overflow-hidden rounded-3xl border border-blush-100 bg-white/95 shadow-lg shadow-skysoft-100/60">
+      <div class="h-32 w-full bg-gradient-to-r from-blush-200 via-pink-100 to-skysoft-200 sm:h-40"></div>
+
+      <div class="px-6 pb-8 sm:px-8">
+        <div class="-mt-16 flex flex-col items-center text-center sm:-mt-20 sm:flex-row sm:items-end sm:gap-6 sm:text-left">
+          <!-- Avatar & unggah foto -->
+          <div class="relative shrink-0">
+            <img
+              id="profile-photo"
+              src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fce7f3'/%3E%3Cstop offset='100%25' stop-color='%23dbeafe'/%3E%3C/linearGradient%3E%3ClinearGradient id='accent' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23ec4899'/%3E%3Cstop offset='100%25' stop-color='%235b8def'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='320' height='320' rx='48' fill='url(%23bg)'/%3E%3Ccircle cx='160' cy='118' r='54' fill='%23ffffff' fill-opacity='0.88'/%3E%3Ccircle cx='160' cy='114' r='36' fill='%23fbcfe8'/%3E%3Cpath d='M74 268c10-46 44-74 86-74s76 28 86 74' fill='%23ffffff' fill-opacity='0.92'/%3E%3Cpath d='M110 268c8-28 26-44 50-44s42 16 50 44' fill='url(%23accent)' fill-opacity='0.22'/%3E%3Ctext x='160' y='296' text-anchor='middle' font-family='Inter, sans-serif' font-size='15' font-weight='600' fill='%23334155'%3EVirginia Merentek%3C/text%3E%3C/svg%3E"
+              alt="Foto Profil Virginia Christia Velove Merentek"
+              class="h-32 w-32 rounded-3xl border-4 border-white object-cover shadow-md ring-2 ring-blush-200/80 sm:h-40 sm:w-40"
+            />
+            <span
+              title="Status: Mahasiswa"
+              class="absolute -bottom-1.5 -right-1.5 inline-flex items-center gap-1 rounded-full border border-skysoft-200 bg-skysoft-50 px-2.5 py-1 text-[11px] font-semibold text-skysoft-600 shadow-sm"
+            >
+              <span class="h-2 w-2 rounded-full bg-skysoft-500"></span>
+              Mahasiswa
+            </span>
+          </div>
+
+          <!-- Ringkasan & kontrol foto -->
+          <div class="mt-4 flex-1 sm:mt-0 sm:pb-1">
+            <p class="text-xs font-semibold uppercase tracking-widest text-blush-600">
+              Profil Pribadi
+            </p>
+            <h1 class="mt-1 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              Virginia Christia Velove Merentek
+            </h1>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+              Suluun, Minahasa Selatan · Lahir 21 Desember 2007 (<span id="header-age" class="font-semibold text-skysoft-600">18</span> tahun)
+            </p>
+
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-3 sm:justify-start">
+              <label
+                for="photo-upload"
+                class="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-gradient-to-r from-blush-500 to-skysoft-500 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:opacity-95 active:scale-[0.99]"
+              >
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+                </svg>
+                <span>Ganti / Unggah Foto</span>
+              </label>
+              <input
+                id="photo-upload"
+                type="file"
+                accept="image/*"
+                class="sr-only"
+              />
+              <button
+                type="button"
+                id="reset-photo-btn"
+                class="hidden rounded-xl border border-skysoft-200 bg-skysoft-50 px-3.5 py-2.5 text-xs font-medium text-skysoft-600 transition hover:bg-skysoft-100"
+              >
+                Kembalikan Foto Bawaan
+              </button>
+            </div>
+            <p id="photo-status" class="mt-2 text-xs text-slate-500" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Biodata & Informasi Pribadi -->
+    <section id="biodata" class="rounded-3xl border border-skysoft-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-skysoft-600">01 · Data Diri</span>
+        <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Biodata &amp; Informasi Pribadi</h2>
+      </div>
+
+      <dl class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border border-blush-100 bg-blush-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-blush-600">Nama Lengkap</dt>
+          <dd class="mt-1 text-sm font-semibold text-slate-900 sm:text-base">Virginia Christia Velove Merentek</dd>
+        </div>
+
+        <div class="rounded-2xl border border-skysoft-100 bg-skysoft-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-skysoft-600">Alamat</dt>
+          <dd class="mt-1 text-sm font-semibold text-slate-900 sm:text-base">Suluun, Minahasa Selatan</dd>
+        </div>
+
+        <div class="rounded-2xl border border-skysoft-100 bg-skysoft-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-skysoft-600">Tanggal Lahir</dt>
+          <dd class="mt-1 flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-900 sm:text-base">
+            <span>21 Desember 2007</span>
+            <span id="age-badge" class="inline-block rounded-full bg-white px-2.5 py-0.5 text-xs font-medium text-skysoft-600 ring-1 ring-skysoft-200">
+              18 tahun
+            </span>
+          </dd>
+        </div>
+
+        <div class="rounded-2xl border border-blush-100 bg-blush-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-blush-600">Jenis Kelamin</dt>
+          <dd class="mt-1 text-sm font-semibold text-slate-900 sm:text-base">Perempuan</dd>
+        </div>
+
+        <div class="rounded-2xl border border-blush-100 bg-blush-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-blush-600">Agama</dt>
+          <dd class="mt-1 text-sm font-semibold text-slate-900 sm:text-base">Kristen Protestan</dd>
+        </div>
+
+        <div class="rounded-2xl border border-skysoft-100 bg-skysoft-50/50 p-4">
+          <dt class="text-xs font-semibold uppercase tracking-wide text-skysoft-600">Status</dt>
+          <dd class="mt-1 text-sm font-semibold text-slate-900 sm:text-base">Mahasiswa</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 2. Tentang Saya -->
+    <section id="tentang" class="rounded-3xl border border-blush-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <span class="text-xs font-semibold uppercase tracking-wider text-blush-600">02 · Cerita Singkat</span>
+      <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Tentang Saya</h2>
+      <div class="mt-4 space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base">
+        <p>
+          Halo! Saya Virginia Christia Velove Merentek, berasal dari Suluun, Kabupaten Minahasa Selatan, Sulawesi Utara. Saya senang mengenal hal-hal baru, menikmati waktu bersama orang-orang terdekat, serta menemukan pengalaman yang dapat memberikan pelajaran dalam kehidupan.
+        </p>
+        <p>
+          Saya percaya bahwa setiap orang memiliki perjalanan dan prosesnya masing-masing. Bagi saya, terus belajar, menghargai hal-hal sederhana, dan berusaha menjadi pribadi yang lebih baik merupakan bagian penting dari kehidupan.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Minat & Nilai Diri -->
+    <section id="minat" class="rounded-3xl border border-skysoft-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <span class="text-xs font-semibold uppercase tracking-wider text-skysoft-600">03 · Pegangan Hidup</span>
+      <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Minat &amp; Nilai Diri</h2>
+      <ul class="mt-5 space-y-3">
+        <li class="flex items-start gap-3 rounded-2xl border border-blush-100 bg-blush-50/40 p-4 text-sm text-slate-700 sm:text-base">
+          <span class="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-blush-500"></span>
+          <span>Menghargai keluarga, pertemanan, dan kebersamaan.</span>
+        </li>
+        <li class="flex items-start gap-3 rounded-2xl border border-skysoft-100 bg-skysoft-50/40 p-4 text-sm text-slate-700 sm:text-base">
+          <span class="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-skysoft-500"></span>
+          <span>Berusaha menjadi pribadi yang lebih baik melalui setiap pengalaman.</span>
+        </li>
+        <li class="flex items-start gap-3 rounded-2xl border border-blush-100 bg-blush-50/40 p-4 text-sm text-slate-700 sm:text-base">
+          <span class="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-blush-500"></span>
+          <span>Mensyukuri hal-hal kecil dalam kehidupan.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Hobi -->
+    <section id="hobi" class="rounded-3xl border border-blush-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <span class="text-xs font-semibold uppercase tracking-wider text-blush-600">04 · Waktu Luang</span>
+      <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Hobi</h2>
+      <div class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border border-blush-100 bg-gradient-to-br from-blush-50/80 to-white p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-blush-100 text-blush-600">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+              </svg>
+            </span>
+            <h3 class="text-base font-semibold text-slate-900">Mendengar musik</h3>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            Menemani hari-hari dengan lagu favorit untuk menenangkan pikiran dan membangun suasana hati yang nyaman.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-skysoft-100 bg-gradient-to-br from-skysoft-50/80 to-white p-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-skysoft-100 text-skysoft-600">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </span>
+            <h3 class="text-base font-semibold text-slate-900">Membaca cerita</h3>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            Menyelami kisah-kisah menarik yang menghadirkan sudut pandang baru, imajinasi, dan makna di sela kesibukan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Perjalanan & Sorotan Singkat -->
+    <section id="perjalanan" class="rounded-3xl border border-skysoft-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <span class="text-xs font-semibold uppercase tracking-wider text-skysoft-600">05 · Jejak &amp; Sudut Favorit</span>
+      <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Perjalanan &amp; Sorotan Singkat</h2>
+
+      <div class="mt-5 space-y-4">
+        <article class="rounded-2xl border border-blush-100 bg-blush-50/40 p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-base font-bold text-slate-900">Akar &amp; Langkah Awal</h3>
+            <span class="rounded-full bg-white px-3 py-0.5 text-xs font-medium text-blush-600 ring-1 ring-blush-200">
+              Suluun, Minahasa Selatan
+            </span>
+          </div>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Tumbuh di lingkungan yang hangat membentuk rasa syukur, keterbukaan, dan semangat untuk terus bertumbuh langkah demi langkah.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-skysoft-200 bg-gradient-to-r from-blush-50/70 via-white to-skysoft-50/80 p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold tracking-wide text-slate-900">MY LITTLE SPACE</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-skysoft-600">A Place to Be</p>
+            </div>
+            <span class="rounded-full bg-skysoft-100 px-3 py-0.5 text-xs font-medium text-skysoft-600">
+              Sudut Pribadi
+            </span>
+          </div>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-700">
+            Ruang untuk menikmati hal yang disukai dan menjadi diri sendiri.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Kontak & Sapaan -->
+    <section id="sapaan" class="rounded-3xl border border-blush-100 bg-white/95 p-6 shadow-sm sm:p-8">
+      <div class="text-center sm:text-left">
+        <span class="text-xs font-semibold uppercase tracking-wider text-blush-600">06 · Kontak &amp; Sapaan</span>
+        <h2 class="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">Tinggalkan Pesan untuk Virginia</h2>
+        <p class="mt-1.5 text-sm text-slate-600">
+          Ingin menyapa atau menitipkan catatan singkat? Silakan tulis pesan Anda di bawah ini.
+        </p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <!-- Formulir Sapaan -->
+        <form id="greeting-form" class="space-y-4 rounded-2xl border border-skysoft-100 bg-gradient-to-b from-blush-50/40 to-skysoft-50/40 p-5 lg:col-span-6" novalidate>
+          <div>
+            <label for="sender-name" class="block text-sm font-semibold text-slate-800">
+              Nama Anda
+            </label>
+            <input
+              id="sender-name"
+              name="name"
+              type="text"
+              required
+              placeholder="Masukkan nama Anda"
+              class="mt-1.5 w-full rounded-xl border border-skysoft-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blush-400 focus:outline-none focus:ring-2 focus:ring-blush-200"
+            />
+          </div>
+
+          <div>
+            <label for="sender-message" class="block text-sm font-semibold text-slate-800">
+              Pesan
+            </label>
+            <textarea
+              id="sender-message"
+              name="message"
+              rows="4"
+              required
+              placeholder="Tulis sapaan atau pesan Anda..."
+              class="mt-1.5 w-full rounded-xl border border-skysoft-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blush-400 focus:outline-none focus:ring-2 focus:ring-blush-200"
+            ></textarea>
+          </div>
+
+          <p id="form-feedback" class="min-h-[1.25rem] text-xs font-medium text-blush-600" role="status" aria-live="polite"></p>
+
+          <button
+            type="submit"
+            class="w-full rounded-xl bg-gradient-to-r from-blush-500 to-skysoft-500 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 active:scale-[0.99]"
+          >
+            Kirim Sapaan
+          </button>
+        </form>
+
+        <!-- Daftar Sapaan Tersimpan -->
+        <div class="rounded-2xl border border-blush-100 bg-white p-5 lg:col-span-6">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <h3 class="text-sm font-bold text-slate-900">
+              Daftar Sapaan (<span id="greeting-count">0</span>)
+            </h3>
+            <button
+              type="button"
+              id="clear-greetings-btn"
+              class="hidden text-xs font-medium text-slate-500 transition hover:text-blush-600"
+            >
+              Hapus Semua
+            </button>
+          </div>
+
+          <div id="greetings-list" class="mt-4 max-h-80 space-y-3 overflow-y-auto pr-1">
+            <!-- Diisi otomatis oleh JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-blush-100 bg-white/80 py-6 text-center text-xs text-slate-500">
+    <p>Virginia Christia Velove Merentek · Suluun, Minahasa Selatan</p>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY_GREETINGS = 'virginia_profile_greetings_v1';
+      const BIRTH_DATE = '2007-12-21';
+
+      /**
+       * Menghitung usia berdasarkan tanggal lahir (21 Desember 2007)
+       * hingga tanggal hari ini.
+       */
+      function calculateAge(birthDateStr) {
+        const parts = birthDateStr.split('-');
+        const year = Number(parts[0]);
+        const monthIndex = Number(parts[1]) - 1;
+        const day = Number(parts[2]);
+
+        const birth = new Date(year, monthIndex, day);
+        const today = new Date();
+
+        let age = today.getFullYear() - birth.getFullYear();
+        const monthDiff = today.getMonth() - birth.getMonth();
+        const dayDiff = today.getDate() - birth.getDate();
+
+        if (monthDiff < 0 || (monthDiff === 0 && dayDiff < 0)) {
+          age -= 1;
+        }
+        return Math.max(0, age);
+      }
+
+      function renderAge() {
+        const age = calculateAge(BIRTH_DATE);
+        const headerAgeEl = document.getElementById('header-age');
+        const ageBadgeEl = document.getElementById('age-badge');
+        if (headerAgeEl) headerAgeEl.textContent = String(age);
+        if (ageBadgeEl) ageBadgeEl.textContent = `${age} tahun`;
+      }
+
+      /**
+       * Mengelola unggah dan pengembalian foto profil di peramban.
+       */
+      function setupPhotoUpload() {
+        const fileInput = document.getElementById('photo-upload');
+        const photoImg = document.getElementById('profile-photo');
+        const resetBtn = document.getElementById('reset-photo-btn');
+        const statusEl = document.getElementById('photo-status');
+
+        if (!fileInput || !photoImg) return;
+
+        const defaultPhotoSrc = photoImg.getAttribute('src') || '';
+        let activeObjectUrl = null;
+
+        fileInput.addEventListener('change', function (event) {
+          const file = event.target.files && event.target.files[0];
+          if (!file) return;
+
+          if (!file.type || !file.type.startsWith('image/')) {
+            if (statusEl) statusEl.textContent = 'Mohon pilih berkas gambar yang valid.';
+            return;
+          }
+
+          try {
+            if (activeObjectUrl) {
+              URL.revokeObjectURL(activeObjectUrl);
+            }
+            activeObjectUrl = URL.createObjectURL(file);
+            photoImg.src = activeObjectUrl;
+            if (resetBtn) resetBtn.classList.remove('hidden');
+            if (statusEl) statusEl.textContent = `Foto "${file.name}" ditampilkan untuk sesi ini.`;
+          } catch (err) {
+            if (statusEl) statusEl.textContent = 'Gagal memuat foto. Silakan coba gambar lain.';
+          }
+        });
+
+        if (resetBtn) {
+          resetBtn.addEventListener('click', function () {
+            if (activeObjectUrl) {
+              URL.revokeObjectURL(activeObjectUrl);
+              activeObjectUrl = null;
+            }
+            fileInput.value = '';
+            photoImg.src = defaultPhotoSrc;
+            resetBtn.classList.add('hidden');
+            if (statusEl) statusEl.textContent = 'Foto dikembalikan ke bawaan.';
+          });
+        }
+      }
+
+      /**
+       * Memuat dan menyimpan daftar sapaan di localStorage.
+       */
+      function loadGreetings() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY_GREETINGS);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveGreetings(items) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY_GREETINGS, JSON.stringify(items));
+        } catch (err) {
+          // Abaikan jika penyimpanan lokal dibatasi
+        }
+      }
+
+      function formatTimeLabel(isoStr) {
+        try {
+          const date = new Date(isoStr);
+          if (Number.isNaN(date.getTime())) return '';
+          return date.toLocaleString('id-ID', {
+            day: 'numeric',
+            month: 'short',
+            year: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit',
+          });
+        } catch (err) {
+          return '';
+        }
+      }
+
+      function renderGreetings(items) {
+        const listEl = document.getElementById('greetings-list');
+        const countEl = document.getElementById('greeting-count');
+        const clearBtn = document.getElementById('clear-greetings-btn');
+
+        if (!listEl || !countEl) return;
+
+        countEl.textContent = String(items.length);
+        if (clearBtn) {
+          clearBtn.classList.toggle('hidden', items.length === 0);
+        }
+
+        listEl.innerHTML = '';
+
+        if (items.length === 0) {
+          const emptyDiv = document.createElement('div');
+          emptyDiv.className = 'rounded-xl border border-dashed border-skysoft-200 bg-skysoft-50/40 p-6 text-center text-sm text-slate-500';
+          emptyDiv.textContent = 'Belum ada sapaan yang tersimpan. Jadilah yang pertama menyapa!';
+          listEl.appendChild(emptyDiv);
+          return;
+        }
+
+        items.forEach(function (item, idx) {
+          const card = document.createElement('div');
+          card.className = idx % 2 === 0
+            ? 'rounded-xl border border-blush-100 bg-blush-50/40 p-3.5'
+            : 'rounded-xl border border-skysoft-100 bg-skysoft-50/40 p-3.5';
+
+          const header = document.createElement('div');
+          header.className = 'flex items-center justify-between gap-2';
+
+          const nameSpan = document.createElement('span');
+          nameSpan.className = 'text-sm font-semibold text-slate-900';
+          nameSpan.textContent = item.name;
+
+          const timeSpan = document.createElement('span');
+          timeSpan.className = 'text-[11px] text-slate-400';
+          timeSpan.textContent = formatTimeLabel(item.createdAt);
+
+          header.appendChild(nameSpan);
+          header.appendChild(timeSpan);
+
+          const msgP = document.createElement('p');
+          msgP.className = 'mt-1.5 whitespace-pre-line text-sm leading-relaxed text-slate-700';
+          msgP.textContent = item.message;
+
+          card.appendChild(header);
+          card.appendChild(msgP);
+          listEl.appendChild(card);
+        });
+      }
+
+      function setupGreetingsForm() {
+        const form = document.getElementById('greeting-form');
+        const nameInput = document.getElementById('sender-name');
+        const messageInput = document.getElementById('sender-message');
+        const feedbackEl = document.getElementById('form-feedback');
+        const clearBtn = document.getElementById('clear-greetings-btn');
+
+        let greetings = loadGreetings();
+        renderGreetings(greetings);
+
+        if (!form) return;
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const name = nameInput ? nameInput.value.trim() : '';
+          const message = messageInput ? messageInput.value.trim() : '';
+
+          if (!name || !message) {
+            if (feedbackEl) {
+              feedbackEl.className = 'min-h-[1.25rem] text-xs font-medium text-blush-600';
+              feedbackEl.textContent = 'Silakan isi Nama Anda dan Pesan terlebih dahulu.';
+            }
+            return;
+          }
+
+          const newEntry = {
+            name: name,
+            message: message,
+            createdAt: new Date().toISOString(),
+          };
+
+          greetings = [newEntry].concat(greetings);
+          saveGreetings(greetings);
+          renderGreetings(greetings);
+
+          if (nameInput) nameInput.value = '';
+          if (messageInput) messageInput.value = '';
+
+          if (feedbackEl) {
+            feedbackEl.className = 'min-h-[1.25rem] text-xs font-medium text-skysoft-600';
+            feedbackEl.textContent = 'Terima kasih! Sapaan Anda sudah tersimpan.';
+          }
+        });
+
+        if (clearBtn) {
+          clearBtn.addEventListener('click', function () {
+            greetings = [];
+            saveGreetings(greetings);
+            renderGreetings(greetings);
+            if (feedbackEl) {
+              feedbackEl.className = 'min-h-[1.25rem] text-xs font-medium text-slate-500';
+              feedbackEl.textContent = 'Semua sapaan lokal telah dihapus.';
+            }
+          });
+        }
+      }
+
+      renderAge();
+      setupPhotoUpload();
+      setupGreetingsForm();
+    })();
+  </script>
+</body>
+  </html>
